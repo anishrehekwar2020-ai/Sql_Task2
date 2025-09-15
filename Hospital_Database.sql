@@ -41,7 +41,7 @@ select * from doctor
 
 CREATE TABLE Pharmacy (
     PharmacyID INT PRIMARY KEY,
-    PharmacyName VARCHAR(100),
+    PharmacyName VARCHAR,
     NumMedicines INT,
     HospitalID INT,
     FOREIGN KEY (HospitalID) REFERENCES Hospital(HospitalID)
